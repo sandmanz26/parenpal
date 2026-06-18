@@ -1,0 +1,52 @@
+@import 'tailwindcss';
+
+/*
+  Design tokens — extracted from the reference screenshot.
+  Single source of truth for the brand palette so every component stays consistent.
+*/
+@theme {
+  --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+
+  /* Brand violet — the primary action / accent color */
+  --color-brand-50: #f3f1fd;
+  --color-brand-100: #e9e4fb;
+  --color-brand-200: #d6ccf8;
+  --color-brand-300: #b7a6f1;
+  --color-brand-400: #957ce8;
+  --color-brand-500: #7857e0;
+  --color-brand-600: #5b3fd9;
+  --color-brand-700: #4a31bd;
+  --color-brand-800: #3d2999;
+  --color-brand-900: #34267d;
+
+  /* Ink — deep indigo used for headings */
+  --color-ink: #2b2a4c;
+  --color-ink-soft: #4b4a6a;
+
+  /* Lavender surfaces / page background */
+  --color-lavender-50: #f6f4fd;
+  --color-lavender-100: #efebfb;
+  --color-lavender-200: #e6e0f8;
+
+  /* Growth accent (the green stat badges in the app) */
+  --color-grow-50: #e9f6ee;
+  --color-grow-500: #3fae6b;
+  --color-grow-600: #2f9457;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-lavender-50 text-ink font-sans antialiased;
+  }
+}
+
+@utility scrollbar-hide {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
