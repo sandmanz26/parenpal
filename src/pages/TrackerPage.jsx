@@ -39,7 +39,7 @@ export default function TrackerPage() {
           <CategoryCard
             key={category.slug}
             category={category}
-            onClick={() => navigate(category.ready ? '/app/tracker/meal' : `/app/tracker/${category.slug}`)}
+            onClick={() => navigate(`/app/tracker/${category.slug}`)}
           />
         ))}
       </div>

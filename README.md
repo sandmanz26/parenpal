@@ -34,6 +34,7 @@ Setiap permintaan & fitur direkap dalam folder [`docs/`](./docs):
 - [`05-meal-flow-kids-time-success.md`](./docs/05-meal-flow-kids-time-success.md) — Choose kids, time wheel reminder & success screen
 - [`06-tracker-meal.md`](./docs/06-tracker-meal.md) — Tracker hub & Meal tracker (add meal into tracker)
 - [`07-breast-form-and-repo-setup.md`](./docs/07-breast-form-and-repo-setup.md) — Breast feeding form (live total) & git repo setup
+- [`08-tracker-homework.md`](./docs/08-tracker-homework.md) — Tracker: Homework (overview, task list, filters)
 
 ## Routing
 
@@ -45,6 +46,8 @@ Setiap permintaan & fitur direkap dalam folder [`docs/`](./docs):
 | `/app/meal-planner` | Meal Planner |
 | `/app/tracker` | Tracker hub |
 | `/app/tracker/meal` | Meal tracker |
+| `/app/tracker/homework` | Homework tracker (overview/empty) |
+| `/app/tracker/homework/tasks` | Homework task list + filters |
 | `/app/{parenting,premium}` | Placeholder |
 
 > **Demo tip:** gunakan floating switcher (kanan-bawah, dalam app) untuk berganti
@@ -59,6 +62,7 @@ Setiap permintaan & fitur direkap dalam folder [`docs/`](./docs):
 - [x] Meal Planner
 - [x] Add recipe flow (search, schedule, calendar)
 - [x] Tracker hub + Meal tracker (add meal entries)
+- [x] Tracker: Homework (overview, task list, filters)
 - [ ] State global anak + multi-anak switcher
 - [ ] Growth charts (percentile)
 - [ ] Tracker page

@@ -6,6 +6,8 @@ import DashboardPage from './pages/DashboardPage'
 import MealPlannerPage from './pages/MealPlannerPage'
 import TrackerPage from './pages/TrackerPage'
 import MealTrackerPage from './pages/MealTrackerPage'
+import HomeworkTrackerPage from './pages/HomeworkTrackerPage'
+import HomeworkTasksPage from './pages/HomeworkTasksPage'
 import AddKidPage from './pages/AddKidPage'
 import PlaceholderPage from './pages/PlaceholderPage'
 
@@ -39,6 +41,8 @@ export default function App() {
             <Route index element={<DashboardPage />} />
             <Route path="tracker" element={<TrackerPage />} />
             <Route path="tracker/meal" element={<MealTrackerPage />} />
+            <Route path="tracker/homework" element={<HomeworkTrackerPage />} />
+            <Route path="tracker/homework/tasks" element={<HomeworkTasksPage />} />
             <Route path="tracker/:slug" element={<TrackerCategoryPlaceholder />} />
             <Route path="meal-planner" element={<MealPlannerPage />} />
             <Route path="parenting" element={<PlaceholderPage title="Parenting" />} />
