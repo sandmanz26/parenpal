@@ -1,8 +1,9 @@
 import Navbar from '../components/landing/Navbar'
 import Hero from '../components/landing/Hero'
-import Features from '../components/landing/Features'
-import HowItWorks from '../components/landing/HowItWorks'
-import CTA from '../components/landing/CTA'
+import CompanionSection from '../components/landing/CompanionSection'
+import KeyFeatures from '../components/landing/KeyFeatures'
+import FAQ from '../components/landing/FAQ'
+import Newsletter from '../components/landing/Newsletter'
 import Footer from '../components/landing/Footer'
 
 export default function LandingPage() {
@@ -11,9 +12,10 @@ export default function LandingPage() {
       <Navbar />
       <main>
         <Hero />
-        <Features />
-        <HowItWorks />
-        <CTA />
+        <CompanionSection />
+        <KeyFeatures />
+        <FAQ />
+        <Newsletter />
       </main>
       <Footer />
     </div>

@@ -35,6 +35,8 @@ Setiap permintaan & fitur direkap dalam folder [`docs/`](./docs):
 - [`06-tracker-meal.md`](./docs/06-tracker-meal.md) — Tracker hub & Meal tracker (add meal into tracker)
 - [`07-breast-form-and-repo-setup.md`](./docs/07-breast-form-and-repo-setup.md) — Breast feeding form (live total) & git repo setup
 - [`08-tracker-homework.md`](./docs/08-tracker-homework.md) — Tracker: Homework (overview, task list, filters)
+- [`09-homework-add-assignment.md`](./docs/09-homework-add-assignment.md) — Homework add-assignment flow (subject sheet, success)
+- [`10-landing-redesign.md`](./docs/10-landing-redesign.md) — Landing page redesign + rebrand to Parenthink
 
 ## Routing
 

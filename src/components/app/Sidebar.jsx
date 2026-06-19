@@ -45,7 +45,7 @@ export default function Sidebar() {
         <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-600 text-white">
           <HeartIcon className="h-5 w-5" />
         </span>
-        <span className="text-lg font-extrabold tracking-tight text-ink">Nura</span>
+        <span className="text-lg font-extrabold tracking-tight text-ink">Parenthink</span>
       </div>
 
       {/* Nav */}
