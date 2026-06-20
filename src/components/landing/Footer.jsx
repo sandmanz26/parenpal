@@ -1,9 +1,9 @@
 import { HeartIcon } from '../icons'
+import StoreButtons from './StoreButtons'
 
 const GROUPS = [
   { title: 'Support', links: ['hello@parenthink.com', 'Help center'] },
   { title: 'Connect', links: ['Instagram', 'Facebook', 'X / Twitter'] },
-  { title: 'Download', links: ['iOS (coming soon)', 'Android (coming soon)'] },
 ]
 
 export default function Footer() {
@@ -38,6 +38,11 @@ export default function Footer() {
               </ul>
             </div>
           ))}
+
+          <div>
+            <h4 className="text-sm font-bold text-ink">Download</h4>
+            <StoreButtons className="mt-4 flex-col" />
+          </div>
         </div>
       </div>
     </footer>

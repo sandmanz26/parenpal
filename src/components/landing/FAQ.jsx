@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import Reveal from './Reveal'
 
 const FAQS = [
   {
@@ -43,7 +44,7 @@ export default function FAQ() {
   return (
     <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8">
       <div className="grid gap-10 lg:grid-cols-[1.4fr_1fr] lg:items-center">
-        <div>
+        <Reveal>
           <h2 className="text-3xl font-extrabold tracking-tight text-ink">FAQ</h2>
           <div className="mt-6">
             {FAQS.map((faq, i) => (
@@ -55,15 +56,15 @@ export default function FAQ() {
               />
             ))}
           </div>
-        </div>
+        </Reveal>
 
-        <div className="flex items-center justify-center rounded-3xl bg-gradient-to-br from-lavender-100 to-brand-50 p-10">
+        <Reveal delay={120} className="flex items-center justify-center rounded-3xl bg-gradient-to-br from-lavender-100 to-brand-50 p-10">
           <div className="relative text-center">
             <span className="text-7xl">🧒</span>
             <span className="absolute -right-2 top-2 text-4xl">🏆</span>
             <span className="absolute -left-3 bottom-4 text-2xl">✨</span>
           </div>
-        </div>
+        </Reveal>
       </div>
     </section>
   )

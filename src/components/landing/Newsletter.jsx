@@ -1,4 +1,6 @@
 import { useState } from 'react'
+import Reveal from './Reveal'
+import StoreButtons from './StoreButtons'
 
 export default function Newsletter() {
   const [email, setEmail] = useState('')
@@ -6,7 +8,7 @@ export default function Newsletter() {
 
   return (
     <section id="download" className="scroll-mt-20 bg-lavender-100/70">
-      <div className="mx-auto max-w-3xl px-5 py-16 text-center sm:px-8">
+      <Reveal as="div" className="mx-auto max-w-3xl px-5 py-16 text-center sm:px-8">
         <h2 className="text-2xl font-extrabold tracking-tight text-ink sm:text-3xl">
           Sign up for expert tips and advice!
         </h2>
@@ -40,7 +42,14 @@ export default function Newsletter() {
             </button>
           </form>
         )}
-      </div>
+
+        <div className="mt-10">
+          <p className="text-xs font-semibold uppercase tracking-wider text-ink-soft">
+            Or download the app
+          </p>
+          <StoreButtons className="mt-3 justify-center" />
+        </div>
+      </Reveal>
     </section>
   )
 }

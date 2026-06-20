@@ -37,6 +37,7 @@ Setiap permintaan & fitur direkap dalam folder [`docs/`](./docs):
 - [`08-tracker-homework.md`](./docs/08-tracker-homework.md) — Tracker: Homework (overview, task list, filters)
 - [`09-homework-add-assignment.md`](./docs/09-homework-add-assignment.md) — Homework add-assignment flow (subject sheet, success)
 - [`10-landing-redesign.md`](./docs/10-landing-redesign.md) — Landing page redesign + rebrand to Parenthink
+- [`11-landing-animations-store-buttons.md`](./docs/11-landing-animations-store-buttons.md) — Scroll-reveal transitions + App Store/Play Store buttons
 
 ## Routing
 

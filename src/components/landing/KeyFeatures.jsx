@@ -1,12 +1,13 @@
 import { CheckIcon } from '../icons'
 import { DashboardMockup, MealPlannerMockup, TrackerMockup } from './mockups'
+import Reveal from './Reveal'
 
 function KeyFeature({ title, body, checklist, mockup, reverse, id }) {
   return (
     <section id={id} className="mx-auto max-w-6xl scroll-mt-20 px-5 py-12 sm:px-8 lg:py-16">
       <div className={`grid items-center gap-10 lg:grid-cols-2 lg:gap-16 ${reverse ? 'lg:[&>*:first-child]:order-2' : ''}`}>
-        <div className="flex justify-center">{mockup}</div>
-        <div className="max-w-md">
+        <Reveal className="flex justify-center">{mockup}</Reveal>
+        <Reveal delay={120} className="max-w-md">
           <span className="text-xs font-bold uppercase tracking-[0.2em] text-ink-soft">Key feature</span>
           <h3 className="mt-3 text-3xl font-extrabold tracking-tight text-ink">{title}</h3>
           <p className="mt-4 leading-relaxed text-ink-soft">{body}</p>
@@ -22,7 +23,7 @@ function KeyFeature({ title, body, checklist, mockup, reverse, id }) {
               ))}
             </ul>
           )}
-        </div>
+        </Reveal>
       </div>
     </section>
   )
